@@ -3,7 +3,6 @@ import dotenv from 'dotenv';
 dotenv.config();
 
 const baseUrl = process.env.BASE_URL || '';
-
 test('has title', async ({ page }) => {
   await page.goto(baseUrl);
 
